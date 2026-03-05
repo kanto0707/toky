@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Tokimahery</title>
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/cart.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="assets/images/logo.png" alt="Tokimahery logo"></a>
+        </div>
+        <ul class="menu" id="navLinks">
+            <li><input type="text" placeholder="Search anything..." class="mobile-search"></li>
+            <li><a class="nav-link" href="index.html">HOME</a></li>
+            <li><a class="nav-link" href="blog.html">BLOG</a></li>
+            <li><a class="nav-link" href="courses.html">COURSES</a></li>
+            <li><a class="nav-link" href="testimonials.html">TESTIMONIALS</a></li>
+            <li><a class="nav-link" href="research.html">RESEARCH</a></li>
+            <li><a class="nav-link" href="contact.html">CONTACT</a></li>
+        </ul>
+        <div class="cart">
+            <input type="text" placeholder="Search anything..." class="desktop-search">
+            <button>
+                <img src="assets/images/basket-shopping-solid-full.svg" class="cart-icon" alt="Cart">
+                <span class="cart-badge">0</span>
+            </button>
+        </div>
+        <div class="burger" id="burgerBtn" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <div class="cart-panel">
+        <div class="cart-panel-header">
+            <h3>Your cart</h3>
+            <button class="cart-close">✕</button>
+        </div>
+        <div class="cart-list"></div>
+        <div class="cart-total-row">
+            <span class="cart-total-label">Total</span>
+            <span class="cart-total-amount"></span>
+        </div>
+        <button class="cart-confirm-btn">Confirm Order</button>
+    </div>
+    <div class="cart-toast"></div>
+    <section class="hero">
+        <div class="hero-top">
+            <span class="line"></span>
+            <span class="hero-label">GET IN TOUCH</span>
+            <span class="line"></span>
+        </div>
+        <h1 class="hero-title">Let's <span>talk</span></h1>
+        <p class="hero-text">Whether you have a project, a question, or just want to say hello — feel free to reach out.
+        </p>
+    </section>
+    <section class="contact-wrapper">
+        <div class="contact-grid">
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="your@email.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <select id="subject">
+                        <option value="">Select a topic...</option>
+                        <option value="course">Book a course</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="translation">Translation</option>
+                        <option value="consulting">Consulting</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Tell me about your project or question..."
+                        required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">SEND MESSAGE</button>
+                <p class="form-success" id="form-success" style="display:none;">
+                    Your message has been sent. I'll get back to you shortly.
+                </p>
+            </form>
+            <div class="contact-info">
+                <h2 class="info-title">Contact details</h2>
+                <div class="info-item">
+                    <span class="info-icon"><i class="fa-solid fa-envelope"></i></span>
+                    <div>
+                        <p class="info-label">Email</p>
+                        <a href="mailto:tokimahery@example.com" class="info-value">tokyramarozaka@gmail.com</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                    <div>
+                        <p class="info-label">Location</p>
+                        <p class="info-value">Antananarivo, Madagascar</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon"><i class="fa-solid fa-clock"></i></span>
+                    <div>
+                        <p class="info-label">Availability</p>
+                        <p class="info-value">Mon – Fri, 8:00 – 18:00 EAT</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <div class="info-label">
+                        <hr>
+                        <p>Socials</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/tokimahery-ramarozaka-b2132224b/"
+                            class="fa-brands fa-linkedin" aria-label="LinkedIn"></a>
+                        <a href="https://www.youtube.com/@tokimaheryramarozaka2116" class="fa-brands fa-youtube"
+                            aria-label="YouTube"></a>
+                        <a href="https://www.facebook.com/tokimahery" class="fa-brands fa-facebook"
+                            aria-label="Facebook"></a>
+                        <a href="https://www.intagram.com/p/DE5OGwDBbJS/" class="fa-brands fa-instagram"
+                            aria-label="Instagram"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="cta">
+        <h2 class="cta-title">Not ready to write?</h2>
+        <p class="cta-text">Browse the courses or explore the research — there's plenty to discover.</p>
+        <div class="cta-buttons">
+            <a href="courses.html" class="cta-browse-btn">BROWSE COURSES</a>
+            <a href="research.html" class="cta-collaborate-btn">SEE RESEARCH</a>
+        </div>
+    </footer>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/js/contact.js"></script>
+    <script src="assets/js/cart.js"></script>
+</body>
+
+</html>

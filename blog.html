@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Tokimahery</title>
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/cart.css">
+    <link rel="stylesheet" href="assets/css/blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="assets/images/logo.png" alt="Tokimahery logo"></a>
+        </div>
+        <ul class="menu" id="navLinks">
+            <li><input type="text" placeholder="Search anything..." class="mobile-search"></li>
+            <li><a class="nav-link" href="index.html">HOME</a></li>
+            <li><a class="nav-link" href="blog.html">BLOG</a></li>
+            <li><a class="nav-link" href="courses.html">COURSES</a></li>
+            <li><a class="nav-link" href="testimonials.html">TESTIMONIALS</a></li>
+            <li><a class="nav-link" href="research.html">RESEARCH</a></li>
+            <li><a class="nav-link" href="contact.html">CONTACT</a></li>
+        </ul>
+        <div class="cart">
+            <input type="text" placeholder="Search anything..." class="desktop-search">
+            <button>
+                <img src="assets/images/basket-shopping-solid-full.svg" class="cart-icon" alt="Cart">
+                <span class="cart-badge">0</span>
+            </button>
+        </div>
+        <div class="burger" id="burgerBtn" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+    <div class="cart-panel">
+        <div class="cart-panel-header">
+            <h3>Your cart</h3>
+            <button class="cart-close">✕</button>
+        </div>
+        <div class="cart-list"></div>
+        <div class="cart-total-row">
+            <span class="cart-total-label">Total</span>
+            <span class="cart-total-amount"></span>
+        </div>
+        <button class="cart-confirm-btn">Confirm Order</button>
+    </div>
+    <div class="cart-toast"></div>
+    <section class="blog-hero">
+        <div class="hero-top">
+            <span class="line"></span>
+            <span class="hero-label">WRITING</span>
+            <span class="line"></span>
+        </div>
+        <h1 class="hero-title">The <span>blog</span></h1>
+        <p class="hero-text">Thoughts on teaching, software engineering, languages, and everything in between.</p>
+    </section>
+    <section class="wrapper">
+        <main class="posts-column" id="posts-container"></main>
+        <aside class="sidebar">
+            <section class="widget widget-archives">
+                <div class="hero-top widget-line">
+                    <span class="line" id="title-archive"></span>
+                    <span class="hero-label">Archives</span>
+                </div>
+                <ul id="archives-list"></ul>
+            </section>
+            <section class="widget widget-newsletter">
+                <div class="hero-top">
+                    <span class="line widget-line" id="title-newsletter"></span>
+                    <span class="hero-label">Newsletter</span>
+                </div>
+                <p>Get new articles straight to your inbox. No spam, ever.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="your@email.com">
+                    <button>Subscribe</button>
+                </div>
+            </section>
+            <section class="widget widget-youtube">
+                <div class="hero-top">
+                    <span class="line widget-line" id="title-youtube"></span>
+                    <span class="hero-label">On YouTube</span>
+                </div>
+                <p class="widget-sub">Latest videos from the channel:</p>
+                <div id="youtube-list" class="yt-list"></div>
+                <a href="https://youtube.com" target="_blank" class="view-all-link">VIEW ALL VIDEOS →</a>
+            </section>
+        </aside>
+    </section>
+    <footer class="cta">
+        <h2 class="cta-title">Want to go deeper?</h2>
+        <p class="cta-text">Explore the courses or get in touch for a consultation.</p>
+        <div class="cta-buttons">
+            <a href="courses.html" class="cta-browse-btn">BROWSE COURSES</a>
+            <a href="contact.html"><button class="cta-collaborate-btn">COLLABORATE</button></a>
+        </div>
+    </footer>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/data/tokimahery.data.js"></script>
+    <script src="assets/js/blog.js"></script>
+    <script src="assets/js/cart.js"></script>
+</body>
+</html>

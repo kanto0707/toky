@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials - Tokimahery</title>
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/testimonials.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="assets/images/logo.png" alt="logo"></a>
+        </div>
+        <ul class="menu" id="navLinks">
+            <li><input type="text" placeholder="Search anything..." class="mobile-search"></li>
+            <li><a class="nav-link" href="index.html">HOME</a></li>
+            <li><a class="nav-link" href="blog.html">BLOG</a></li>
+            <li><a class="nav-link" href="courses.html">COURSES</a></li>
+            <li><a class="nav-link" href="testimonials.html">TESTIMONIALS</a></li>
+            <li><a class="nav-link" href="research.html">RESEARCH</a></li>
+            <li><a class="nav-link" href="contact.html">CONTACT</a></li>
+        </ul>
+        <div class="cart">
+            <input type="text" placeholder="Search anything..." class="desktop-search">
+            <button>
+                <img src="assets/images/basket-shopping-solid-full.svg" class="cart-icon" alt="Cart">
+                <span class="cart-badge">0</span>
+            </button>
+        </div>
+        <div class="burger" id="burgerBtn" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+    <div class="cart-panel">
+        <div class="cart-panel-header">
+            <h3>Your cart</h3>
+            <button class="cart-close">✕</button>
+        </div>
+        <div class="cart-list"></div>
+        <div class="cart-total-row">
+            <span class="cart-total-label">Total</span>
+            <span class="cart-total-amount"></span>
+        </div>
+        <button class="cart-confirm-btn">Confirm Order</button>
+    </div>
+    <div class="cart-toast"></div>
+    <section class="hero">
+        <div class="hero-top">
+            <span class="line"></span>
+            <span class="hero-label">SOCIAL PROOF</span>
+            <span class="line"></span>
+        </div>
+        <h1 class="hero-title">What people <span>say</span></h1>
+        <p class="hero-text">Hundreds of students, collaborators, and clients have trusted Tokimahery's expertise. Here's what they have to say.</p>
+    </section>
+    <main>
+        <section class="students">
+            <div class="section-top">
+                <span class="line"></span>
+                <span class="section-label">STUDENTS</span>
+            </div>
+            <div class="cardzone" id="studentsCards"></div>
+        </section>
+        <section class="collaborators">
+            <div class="section-top">
+                <span class="line"></span>
+                <span class="section-label">COLLABORATORS</span>
+            </div>
+            <div class="cardzone" id="collaboratorsCards"></div>
+        </section>
+        <section class="customers">
+            <div class="section-top">
+                <span class="line"></span>
+                <span class="section-label">CUSTOMERS</span>
+            </div>
+            <div class="cardzone" id="customersCards"></div>
+        </section>
+    </main>
+    <footer class="cta">
+        <h2 class="cta-title">Join them.</h2>
+        <p class="cta-text">Whether you want to learn, collaborate, or get something built — Tokimahery is ready to help you move forward.</p>
+        <div class="cta-buttons">
+            <a href="courses.html" class="cta-browse-btn">BOOK A COURSE</a>
+            <a href="contact.html"><button class="cta-collaborate-btn">COLLABORATE</button></a>
+        </div>
+    </footer>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/data/tokimahery.data.js"></script>
+    <script src="assets/js/testimonials.js"></script>
+    <script src="assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home — Tokimahery</title>
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/cart.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="assets/images/logo.png" alt="Tokimahery logo"></a>
+        </div>
+        <ul class="menu" id="navLinks">
+            <li><input type="text" placeholder="Search anything..." class="mobile-search"></li>
+            <li><a class="nav-link" href="index.html">HOME</a></li>
+            <li><a class="nav-link" href="blog.html">BLOG</a></li>
+            <li><a class="nav-link" href="courses.html">COURSES</a></li>
+            <li><a class="nav-link" href="testimonials.html">TESTIMONIALS</a></li>
+            <li><a class="nav-link" href="research.html">RESEARCH</a></li>
+            <li><a class="nav-link" href="contact.html">CONTACT</a></li>
+        </ul>
+        <div class="cart">
+            <input type="text" placeholder="Search anything..." class="desktop-search">
+            <button>
+                <img src="assets/images/basket-shopping-solid-full.svg" class="cart-icon" alt="Cart">
+                <span class="cart-badge">0</span>
+            </button>
+        </div>
+        <div class="burger" id="burgerBtn" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+    <div class="cart-panel">
+        <div class="cart-panel-header">
+            <h3>Your cart</h3>
+            <button class="cart-close">✕</button>
+        </div>
+        <div class="cart-list"></div>
+        <div class="cart-total-row">
+            <span class="cart-total-label">Total</span>
+            <span class="cart-total-amount"></span>
+        </div>
+        <button class="cart-confirm-btn">Confirm Order</button>
+    </div>
+    <div class="cart-toast"></div>
+    <main>
+        <section class="hero">
+            <div class="hero-inner">
+                <div class="hero-left">
+                    <div class="subtitle">
+                        <div class="line"></div>
+                        <p class="portfolio-label">PORTFOLIO &amp; SERVICES</p>
+                    </div>
+                    <img class="responsive-img" src="assets/images/square-image.jpg" alt="Profile">
+                    <h1>Tokimahery <em>Ramarozaka</em></h1>
+                    <p class="description">CONSULTANT &bull; TEACHER &bull; DEVELOPER &bull; TRANSLATOR &bull; PHD</p>
+                    <p class="hero-text">Bridging knowledge across disciplines — from cutting-edge software development to academic research and multilingual expertise.</p>
+                    <div class="hero-actions">
+                        <a href="courses.html" class="btn-primary">Book a course</a>
+                        <a href="#about" class="btn-secondary">About me</a>
+                    </div>
+                    <a href="contact.html" class="redlink">ASK FOR A COLLABORATION &rarr;</a>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/tokimahery" aria-label="Facebook" class="fa-brands fa-facebook"></a>
+                        <a href="https://www.youtube.com/@tokimaheryramarozaka2116" aria-label="YouTube" class="fa-brands fa-youtube"></a>
+                        <a href="https://www.intagram.com/p/DE5OGwDBbJS/" aria-label="Instagram" class="fa-brands fa-instagram"></a>
+                        <a href="https://www.linkedin.com/in/tokimahery-ramarozaka-b2132224b/" aria-label="LinkedIn" class="fa-brands fa-linkedin"></a>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="circle-deco"></div>
+                    <div class="circle-ring"><div class="circle-ring-inner"></div></div>
+                    <img src="assets/images/square-image.jpg" alt="Tokimahery Ramarozaka">
+                </div>
+            </div>
+        </section>
+        <section class="about-me" id="about">
+            <div class="about-inner">
+                <div class="about-left">
+                    <div class="subtitle">
+                        <div class="line"></div>
+                        <p class="subtitle-dark">WHO I AM</p>
+                    </div>
+                    <h2>About <em class="em-dark">me</em></h2>
+                </div>
+                <div class="about-right">
+                    <p id="aboutMePart1"></p>
+                    <p id="aboutMePart2"></p>
+                    <hr>
+                    <div class="numbers">
+                        <div class="number">
+                            <p id="years_counter" class="counter"></p>
+                            <p id="years_label" class="label"></p>
+                        </div>
+                        <div class="number">
+                            <p id="students_counter" class="counter"></p>
+                            <p id="students_label" class="label"></p>
+                        </div>
+                        <div class="number">
+                            <p id="topics_counter" class="counter"></p>
+                            <p id="topics_label" class="label"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="courses-section">
+            <div class="subtitle2">
+                <div class="line"></div>
+                <p>LEARNING</p>
+                <div class="line"></div>
+            </div>
+            <h2 class="courses-heading">Courses <em class="em-courses">online</em> and offline</h2>
+            <div class="courses-cards">
+                <div class="course-card">
+                    <p class="tag" id="tag1"></p>
+                    <h4 id="title1"></h4>
+                    <hr>
+                    <div class="card-meta"><p id="mode1"></p><p id="duration1"></p></div>
+                </div>
+                <div class="course-card">
+                    <p class="tag" id="tag2"></p>
+                    <h4 id="title2"></h4>
+                    <hr>
+                    <div class="card-meta"><p id="mode2"></p><p id="duration2"></p></div>
+                </div>
+                <div class="course-card">
+                    <p class="tag" id="tag3"></p>
+                    <h4 id="title3"></h4>
+                    <hr>
+                    <div class="card-meta"><p id="mode3"></p><p id="duration3"></p></div>
+                </div>
+            </div>
+            <a href="courses.html" class="redlink">VIEW ALL COURSES &rarr;</a>
+        </section>
+        <section class="experience-section">
+            <div class="exp-header">
+                <div class="subtitle">
+                    <div class="line"></div>
+                    <p class="subtitle-dark">BACKGROUND</p>
+                </div>
+                <h2>Experience</h2>
+            </div>
+            <div class="exp-grid">
+                <div class="block"><div class="block-items"><p id="year1" class="year"></p><p id="role1" class="role"></p><p id="org1" class="org"></p><p id="desc1" class="exp-desc"></p></div></div>
+                <div class="block"><div class="block-items"><p id="year2" class="year"></p><p id="role2" class="role"></p><p id="org2" class="org"></p><p id="desc2" class="exp-desc"></p></div></div>
+                <div class="block"><div class="block-items"><p id="year3" class="year"></p><p id="role3" class="role"></p><p id="org3" class="org"></p><p id="desc3" class="exp-desc"></p></div></div>
+                <div class="block"><div class="block-items"><p id="year4" class="year"></p><p id="role4" class="role"></p><p id="org4" class="org"></p><p id="desc4" class="exp-desc"></p></div></div>
+            </div>
+        </section>
+    </main>
+    <footer class="cta">
+        <h2 class="cta-title">Ready to collaborate?</h2>
+        <p class="cta-text">Whether you're looking for a course or a translation — let's talk.</p>
+        <div class="cta-buttons">
+            <a href="contact.html" class="cta-collaborate-btn">GET IN TOUCH</a>
+        </div>
+    </footer>
+    <script src="assets/js/navbar.js"></script>
+    <script src="assets/data/tokimahery.data.js"></script>
+    <script src="assets/js/home.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/courses.js"></script>
+</body>
+</html>
